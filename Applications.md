@@ -4,8 +4,8 @@ Itself server has no high level logic.
 *put an example there*
 
 Here are the main methods which you can use in your application:
-`using namespace Neko::Http; // http server
-using namespace Neko::Net::Http; // the main framework network code
+`   using namespace Neko::Http; // http server
+    using namespace Neko::Net::Http; // the main framework network code
 
     extern "C"
     { 
