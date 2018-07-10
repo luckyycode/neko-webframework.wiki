@@ -7,8 +7,8 @@ Here are the main methods which you can use in your application:
 `using namespace Neko::Http; // http server
 using namespace Neko::Net::Http; // the main framework network code
 
-extern "C"
-{ 
+    extern "C"
+    { 
     /**
      * This is called on early module initialization.
      */
@@ -33,4 +33,4 @@ extern "C"
     void OnApplicationExit()
     {
     };
-}`
+    }`
