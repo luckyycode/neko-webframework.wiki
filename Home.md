@@ -7,8 +7,7 @@ _Overview_
 Skylar is a powerful cross-platform, module based web server (contains no higher level logic).
 
 **Features:**
-* Http/1.1
-* Http/2 (wip)
+* Http(s) 1.1/2
 * WebSockets
 * Applications (modules)
 * Multithreaded
