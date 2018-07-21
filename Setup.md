@@ -40,3 +40,4 @@ It's the main server settings file which looks like this:
     }
 
     
+Settings file is only loaded on Skylar server initialization.
