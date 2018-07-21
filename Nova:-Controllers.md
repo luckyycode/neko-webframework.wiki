@@ -11,7 +11,7 @@ tl;dr:
 
     class WebApplication : public IWebApplication
     {
-     public:
+    public:
 
         WebApplication(const ApplicationInitContext& context)
         : IWebApplication(context)
@@ -35,4 +35,38 @@ On initialization controller registration must be done. This is required to prep
 
 When a request is made, routing system processes a url and gives us controller/action, which is used to find the requested controller context with a needed action, if controller context is found a _new_ instance of Controller object is created and pre-/post-filters are executed, every controller gets destroyed after request processing.
 
-Each controller contains the information about request itself, identity session and miscellaneous data. See [here](https://github.com/luckyycode/neko-webframework/blob/master/Nova/IController.h)
+Each controller contains the information about request itself, identity session and miscellaneous data. See [here](https://github.com/luckyycode/neko-webframework/blob/master/Nova/IController.h).
+
+Example of controller class:
+
+
+    using namespace Neko::Net::Http;
+    class HomeController : public Nova::IController
+    {
+    public:
+
+        NOVA_CONTROLLER(HomeController);
+
+        void Index()
+        {
+            bool isAuthenticated = GetUserManager().IsUserAuthenticated(Session);
+
+            if (isAuthenticated)
+            {
+                ObjectResult result("Perhaps");
+
+                Ok(&result);
+            }
+            else
+            {
+                ObjectResult result("No");
+
+                NotAuthorized(&result);
+            }
+        }
+
+        void Doges()
+        {
+            PhysicalFile("doges.html");
+        }
+    };
