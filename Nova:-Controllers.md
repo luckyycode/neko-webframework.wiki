@@ -40,7 +40,6 @@ Each controller contains the information about request itself, identity session 
 Example of controller class:
 
 
-    using namespace Neko::Net::Http;
     class HomeController : public Nova::IController
     {
     public:
