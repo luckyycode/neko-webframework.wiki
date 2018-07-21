@@ -16,6 +16,7 @@ It's the main server settings file which looks like this:
 		    "maxMemoryUsage" : 0
 	    },
 
+            // the list of server applications
 	    "applications" :  [ 
 		    {
 			    "application" :  {
