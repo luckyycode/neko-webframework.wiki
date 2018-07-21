@@ -26,3 +26,7 @@ Nova is a mini framework library which can be used when building your own server
 * Identity (users)
 * Database support
 * Request context object. The context contains base/example logic for parsing Skylar requests. 
+
+## Sample project
+
+Sample project contains examples of server applications using some Nova features.
