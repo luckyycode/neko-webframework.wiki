@@ -12,8 +12,10 @@ Here are the main methods which you can use in your application:
     extern "C"
     { 
         /** This is called on early module initialization. */
-        bool OnApplicationInit(ApplicationInitDesc desc)
-        { }
+        bool OnApplicationInit(ApplicationInitContext context)
+        { 
+            // context contains some useful shared server objects which this application can use (e.g. file system, allocator)
+        }
     
         /** This is called when a requested application has been found. */
         int16 OnApplicationRequest(RequestData* request, ResponseData * response)
