@@ -12,7 +12,7 @@ It's the main server settings file which looks like this:
     {
 
 	    "shared" : {
-		    "threadMaxCount" : 4,                       // maximum threads count, if 0 system available # of cpus will be used
+		    "threadMaxCount" : 64,                       // maximum threads count, if 0 system available # of cpus will be used
 		    "maxMemoryUsage" : 0
 	    },
 
