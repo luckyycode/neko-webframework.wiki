@@ -1,7 +1,7 @@
 This server is extensible into many hot-plug server applications (modules).
 Itself server has no high level logic. 
 
-*put an example there*
+*See the "SampleModule" directory for more examples with use of Nova features.*
 
 Here are the main methods which you can use in your application:
 `
